@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SmartWater Dashboard",
+  "description": "A high-performance water consumption monitoring dashboard featuring real-time analysis, cost projection, and smart alerts for household water management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
